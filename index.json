@@ -2,7 +2,7 @@
  "version": 1,
  "title": "Adv Precalc",
  "year": "2026-27",
- "generated": "2026-11-23T21:48:24+00:00",
+ "generated": "2026-12-05T15:05:18+00:00",
  "rows": [
   {
    "kind": "unit",
@@ -450,7 +450,7 @@
    "tickets": [
     {
      "file": "p/3-6-radian-ticket-1.pdf",
-     "hash": "5c1d185d036fd40d2404228c6cc5c01568cffa889e332dedb2f53a6ccba96aca"
+     "hash": "29bc50d612058515b735d40a34cfcdeefbca94fe3d94feec292a9d2d4394f24f"
     }
    ]
   },
@@ -471,6 +471,10 @@
     {
      "file": "p/3-6b-trig-of-angles-ticket-1.pdf",
      "hash": "106945f48d8e8f443563119f29b2b63e77d4991db32ef3abb4344e13c6c48e82"
+    },
+    {
+     "file": "p/3-6b-trig-of-angles-ticket-2.pdf",
+     "hash": "871c8a0e14a1228e522ccdaa55262080ec8824fcdeea38ccee2bd6231c36adb0"
     }
    ]
   },
@@ -1326,8 +1330,8 @@
   {
    "key": "Days/Unit 3- Trig/3.6-radian/warmup/warmup.pdf",
    "file": "p/3-6-radian-ticket-1.pdf",
-   "hash": "5c1d185d036fd40d2404228c6cc5c01568cffa889e332dedb2f53a6ccba96aca",
-   "bytes": 61493
+   "hash": "29bc50d612058515b735d40a34cfcdeefbca94fe3d94feec292a9d2d4394f24f",
+   "bytes": 79095
   },
   {
    "key": "Days/Unit 3- Trig/3.6b-Trig of angles (Stewart 6.3-6.4)/quarto/3-6b-trig-of-angles.html",
@@ -1341,6 +1345,12 @@
    "file": "p/3-6b-trig-of-angles-ticket-1.pdf",
    "hash": "106945f48d8e8f443563119f29b2b63e77d4991db32ef3abb4344e13c6c48e82",
    "bytes": 110445
+  },
+  {
+   "key": "Days/Unit 3- Trig/3.6b-Trig of angles (Stewart 6.3-6.4)/ticket/warmup.pdf",
+   "file": "p/3-6b-trig-of-angles-ticket-2.pdf",
+   "hash": "871c8a0e14a1228e522ccdaa55262080ec8824fcdeea38ccee2bd6231c36adb0",
+   "bytes": 78746
   },
   {
    "key": "Days/Unit 3- Trig/3.8-law of cosine/warmup.pdf",
