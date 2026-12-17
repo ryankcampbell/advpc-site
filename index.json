@@ -2,7 +2,7 @@
  "version": 1,
  "title": "Adv Precalc",
  "year": "2026-27",
- "generated": "2026-12-05T15:05:18+00:00",
+ "generated": "2026-12-17T23:45:47+00:00",
  "rows": [
   {
    "kind": "unit",
@@ -563,7 +563,13 @@
    "sec": "§7.1",
    "topic": "Trig identities",
    "hw": "",
-   "assess": ""
+   "assess": "",
+   "tickets": [
+    {
+     "file": "p/3-9-trig-identities-ticket-1.pdf",
+     "hash": "faba34885f4200af59fde7ac6f7a2690add65df66974b5c9001a41ba7cad7ce0"
+    }
+   ]
   },
   {
    "kind": "lesson",
@@ -1357,6 +1363,12 @@
    "file": "p/3-8-law-of-cosine-ticket-1.pdf",
    "hash": "c52721d5579f83b25a5a4c046ddd805aa847dbbccde68eb51ac5ff990a476a09",
    "bytes": 78697
+  },
+  {
+   "key": "Days/Unit 3- Trig/3.9-trig identities (Stewart 7.1)/ticket/warmup.pdf",
+   "file": "p/3-9-trig-identities-ticket-1.pdf",
+   "hash": "faba34885f4200af59fde7ac6f7a2690add65df66974b5c9001a41ba7cad7ce0",
+   "bytes": 81489
   },
   {
    "key": "Days/Unit 4 - Limits/4.1-Four Ways to Represent a Function/Warmup/warmup1.1.pdf",
